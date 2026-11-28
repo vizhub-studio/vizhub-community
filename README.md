@@ -1,17 +1,51 @@
-# VizHub feedback and issue tracker
+# VizHub Community
 
-This repository collects **community feedback and historical issue discussions** about VizHub. It contains issue templates and documentation, **not** the implementation of the current VizHub application.
+Welcome to the public community repository for [VizHub](https://vizhub.com/), a platform for creating, sharing, and collaborating on interactive data visualizations.
 
-## Submit feedback
+This repository collects product feedback, historical issue discussions, and public community resources, including presentations, Office Hours materials, and technical publications. It is not the implementation of the current VizHub application.
+
+## Product feedback
 
 - [Browse existing issues](https://github.com/vizhub-studio/vizhub-feedback/issues) before submitting a duplicate.
-- [Open a new issue](https://github.com/vizhub-studio/vizhub-feedback/issues/new) with reproduction steps, expected behavior, actual behavior, and any non-sensitive screenshots or links.
-- For a confirmed source-code issue, the relevant [VizHub organization repository](https://github.com/vizhub-studio) may provide a more specific issue tracker. Repository maintainers can redirect reports as needed.
+- [Open a new issue](https://github.com/vizhub-studio/vizhub-feedback/issues/new) to report a bug, suggest an improvement, or share product feedback.
+- For bugs, include reproduction steps, expected behavior, actual behavior, and non-sensitive screenshots or visualization links.
+- For confirmed source-code issues, the relevant [VizHub organization repository](https://github.com/vizhub-studio) may provide a more specific issue tracker. Maintainers can redirect reports as needed.
 
-## Scope and historical status
+Do not paste API keys, private project links, billing details, personal data, or authentication tokens into public issues.
 
-Older community links and Kanban boards under `datavis-tech` referred to previous organizational locations and may no longer be active. An open issue here does **not** guarantee a current support SLA or that the corresponding feature exists in the latest VizHub product.
+Existing issues and their history remain part of this repository. Older issues may refer to previous versions of VizHub; identify earlier VizHub Cloud/V2/V3 experiences explicitly in bug reports. Legacy community links and Kanban boards under `datavis-tech` may no longer be active. An open issue does not guarantee a current support SLA or that the corresponding feature exists in the latest product.
 
-Do not paste API keys, private project links, billing details, personal data, or authentication tokens into public issues. The current product is [VizHub](https://vizhub.com/); earlier VizHub Cloud/V2/V3 experiences should be identified explicitly in bug reports.
+## Community resources
 
-There is **no `package.json` or local test/build command** in this repository.
+| Directory | Contents |
+| --- | --- |
+| `presentations/` | Office Hours slide decks, conference talks, and workshop materials |
+| `white-papers/` | Public technical and enterprise white papers |
+| `roadmaps/` | Public product direction and planning materials, when published |
+| `brand-assets/` | Approved logos and media resources, when published |
+
+These directories are added as materials are published.
+
+### Publishing a presentation
+
+Use a dated directory for each event, with both the editable PowerPoint and a PDF for convenient viewing:
+
+```text
+presentations/
+  YYYY-MM-DD-event-name/
+    README.md
+    slides.pptx
+    slides.pdf
+```
+
+The event README should include the title, date, presenter, and links to any recording, featured visualizations, demos, or related releases.
+
+Publish only materials intended for public distribution. Keep confidential customer information, internal plans, credentials, and private investor materials out of this repository.
+
+## Explore VizHub
+
+- [VizHub](https://vizhub.com/) — create and explore visualizations.
+- [Public GitHub repositories](https://github.com/vizhub-studio) — discover the open-source VizHub ecosystem.
+- [Repository catalog](https://github.com/vizhub-studio/.github/blob/main/REPOSITORY_CATALOG.md) — find the appropriate repository for library-specific feedback and contributions.
+
+This repository contains issue templates, documentation, and community resources. There is no `package.json` or local test/build command.
